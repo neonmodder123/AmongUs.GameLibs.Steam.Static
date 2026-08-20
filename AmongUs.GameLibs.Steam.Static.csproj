@@ -6,7 +6,7 @@
     
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageId>AmongUs.GameLibs.Steam.Static</PackageId>
-    <Version>2026.6.5</Version>
+    <Version>2026.8.18</Version>
     <Authors>neonmodder123</Authors>
     <Description>Adds AmongUs.GameLibs.Steam's DLL references statically to lib</Description>
     <PackageReadmeFile>README.md</PackageReadmeFile>

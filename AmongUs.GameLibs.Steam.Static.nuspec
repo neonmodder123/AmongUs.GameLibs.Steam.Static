@@ -2,7 +2,7 @@
 <package>
   <metadata>
     <id>AmongUs.GameLibs.Steam.Static</id>
-    <version>2026.6.5</version>
+    <version>2026.8.18</version>
     <authors>neonmodder123</authors>
     <description>Adds AmongUs.GameLibs.Steam's DLL references statically to lib</description>
     <dependencies>
