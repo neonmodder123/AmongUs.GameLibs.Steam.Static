@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+  <metadata>
+    <id>AmongUs.GameLibs.Steam.Static</id>
+    <version>2026.6.5</version>
+    <authors>neonmodder123</authors>
+    <description>Adds AmongUs.GameLibs.Steam's DLL references statically to lib</description>
+    <dependencies>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="lib/net6.0/*.dll" target="lib/net6.0/" />
+  </files>
+  <PropertyGroup>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/"/>
+  </ItemGroup>
+</package>
